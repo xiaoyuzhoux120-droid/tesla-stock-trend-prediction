@@ -91,6 +91,7 @@ backend, so it runs fine on headless machines / CI.
 ## Authors
 
 Zhenyu Wang
+
 University of California, Santa Barbara
 
 ## License
