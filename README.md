@@ -90,7 +90,8 @@ backend, so it runs fine on headless machines / CI.
 
 ## Authors
 
-Zhenyu Wang (Jimmy) — Xiamen No.1 High School of Fujian, Xiamen, China.
+Zhenyu Wang
+University of California, Santa Barbara
 
 ## License
 
